@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Feco videólista</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 128'%3E%3Cg transform='translate(21 0) skewX(-10)' fill='none' stroke-width='13'%3E%3Cpath d='M22 116V54A42 42 0 0 1 64 12H92' stroke='%2350ADC9'/%3E%3Cpath d='M46 116V72A22 22 0 0 1 68 50H84' stroke='%2350ADC9'/%3E%3C/g%3E%3Ccircle cx='126.9' cy='12' r='7' fill='%23F2A230'/%3E%3C/svg%3E">
+<style>
+/*BETUK*/
+:root{--bg:#161A2C;--fel:#1E2338;--fel2:#282E47;--sz:#EEF2F7;--hal:#AEB6C8;--von:#323952;--ki:#6CC3DD;--jel:#fff;color-scheme:dark}
+:root[data-t=vilagos]{--bg:#F3F6F9;--fel:#fff;--fel2:#E6ECF2;--sz:#242943;--hal:#4A5068;--von:#D3DBE5;--ki:#23708A;--jel:#242943;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--sz);font:400 15px/1.5 Montserrat,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit;max-width:100%}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--ki);outline-offset:2px}
+h1,h2{font-family:Saira,"Arial Narrow",sans-serif;font-style:italic;font-weight:800;line-height:1.1;letter-spacing:.01em;margin:0;text-wrap:balance}
+h1{font-size:34px;text-transform:uppercase}h2{font-size:22px;margin:34px 0 14px}
+#app{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:100vh}
+#menu{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--fel);border-right:1px solid var(--von);padding:20px 14px;display:flex;flex-direction:column;gap:3px}
+.logo{display:flex;align-items:center;gap:11px;padding:0 8px 16px;font:italic 800 21px/1 Saira,"Arial Narrow",sans-serif}.logo svg{width:42px;flex:none}
+.mp{display:flex;align-items:center;gap:9px;width:100%;text-align:left;border:0;background:none;padding:9px 10px;border-radius:9px;font-weight:600;overflow-wrap:anywhere}
+.mp span:first-child{flex:1}.mp:hover{background:var(--fel2)}.mp.akt{background:var(--ki);color:#10142a}[data-t=vilagos] .mp.akt{color:#fff}
+.mp.ut{color:var(--ki)}.mp.gy{font-weight:400;padding:7px 10px 7px 24px;font-size:14px}.db{font-size:12px;opacity:.8;font-variant-numeric:tabular-nums}
+.also{margin-top:auto;padding:16px 8px 0;font-size:12.5px;color:var(--hal);display:grid;gap:8px}
+main{padding:20px 32px 40px;min-width:0;width:100%;max-width:1360px}
+.sav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+.sav input{flex:1 1 220px;min-width:0}.sav input,select,.gomb{background:var(--fel);border:1px solid var(--von);border-radius:9px;padding:9px 13px;min-height:42px}
+.gomb{font-weight:600}.gomb:hover{border-color:var(--ki)}.gomb[aria-pressed=true]{background:var(--ki);border-color:var(--ki);color:#10142a}[data-t=vilagos] .gomb[aria-pressed=true]{color:#fff}
+.fo{background:var(--ki);border-color:var(--ki);color:#10142a}[data-t=vilagos] .fo{color:#fff}
+#ham{display:none}.morzsa{font-size:13px;color:var(--hal);margin-bottom:6px}.morzsa a:hover{color:var(--ki)}
+.al{color:var(--hal);margin:6px 0 0}.szur{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.szur .cs{display:flex}.cs .gomb{border-radius:0;margin-left:-1px}.cs .gomb:first-child{border-radius:9px 0 0 9px}.cs .gomb:last-child{border-radius:0 9px 9px 0}
+/* kép */
+.kep{position:relative;display:block;overflow:hidden;background:var(--fel2)}
+.kep img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.kep .hat{filter:blur(18px) brightness(.55);transform:scale(1.15)}.video .kep img:not(.hat){object-fit:contain}
+.kep i{position:absolute;right:8px;bottom:8px;background:#0c0f1ce0;color:#fff;font:600 12.5px/1 Montserrat,sans-serif;padding:5px 7px;border-radius:6px}
+.kep b{position:absolute;left:8px;top:8px;background:#F2A230;color:#161A2C;font-size:12px;line-height:1;padding:5px 8px;border-radius:6px}
+.kep u{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px;border-radius:50%;background:#0c0f1cb8;transition:transform .15s}.kep u:after{content:"";position:absolute;left:21px;top:16px;border:solid transparent;border-width:11px 0 11px 17px;border-left-color:#fff}
+.kep:hover u{transform:scale(1.14)}@media(prefers-reduced-motion:reduce){.kep u{transition:none}}
+/* kártyák */
+.kartya{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:18px;grid-auto-flow:dense}
+.v{background:var(--fel);border:1px solid var(--von);border-radius:13px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.kartya .video{grid-column:span 2}.kartya .kep{height:310px}.v .t{padding:13px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.tm{align-self:flex-start;font-size:12.5px;font-weight:600;display:flex;gap:6px;align-items:center}.tm:before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c);flex:none}.tm:hover{text-decoration:underline}
+.cim{font-weight:600;line-height:1.35;overflow-wrap:anywhere}.cim:hover{color:var(--ki)}.le{font-size:13.5px;color:var(--hal)}.me{font-size:12.5px;color:var(--hal);margin-top:auto;padding-top:4px}.me strong{color:var(--sz)}
+.lat{border:1px solid var(--von);background:none;border-radius:8px;padding:7px 10px;font-size:13px;font-weight:600}.lat:hover{border-color:var(--ki)}.lat[aria-pressed=true]{background:#4FC3A1;border-color:#4FC3A1;color:#10142a}.kesz .kep img{opacity:.45}
+/* lista */
+.lista{display:grid;gap:10px}.lista .v{flex-direction:row}.lista .kep{width:200px;flex:none;min-height:124px}.lista .t{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-content:center}.lista .t>*{grid-column:1}.lista .lat{grid-column:2;grid-row:1/6;align-self:center}
+/* képfal */
+.fal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;grid-auto-flow:dense}.fal .v{border:0;border-radius:9px}.fal .video{grid-column:span 2}.fal .kep{height:300px}.fal .t{position:absolute;pointer-events:none;left:0;right:0;bottom:0;padding:44px 52px 10px 11px;background:linear-gradient(transparent,#0c0f1cf2);color:#fff;flex:none}.fal .v{position:relative}.fal .le,.fal .lat,.fal .tm{display:none}.fal .me,.fal .me strong{color:#dfe5ef}.fal .cim{font-size:13px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.fal .kep i{z-index:1}.fal .me a,.fal .me br,.fal .kep u{display:none}.fal .me{font-size:0}.fal .me strong{font-size:12px}
+/* kezdő */
+.hos{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--fel);border:1px solid var(--von);border-radius:16px;overflow:hidden;margin-top:20px}.hos .kep{min-height:350px}.hos .t{padding:28px;display:flex;flex-direction:column;gap:12px;justify-content:center}.hos .cim{font:italic 800 25px/1.15 Saira,"Arial Narrow",sans-serif}.hos .me{margin:0}.hos .go{display:flex;flex-wrap:wrap;gap:9px}
+.csemp{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}.csemp a{position:relative;height:150px;border-radius:13px;overflow:hidden;display:flex;align-items:flex-end;color:#fff;border-bottom:5px solid var(--c)}.csemp .kep{position:absolute;inset:0}.csemp a:after{content:"";position:absolute;inset:0;background:linear-gradient(#0c0f1c30,#0c0f1ce6)}.csemp span:last-child{position:relative;z-index:1;padding:12px 14px;font-weight:600;line-height:1.3}.csemp small{display:block;font-weight:400}.csemp a:hover img{transform:scale(1.05)}
+.nap{font-weight:600;margin:24px 0 10px;color:var(--ki)}.ures{padding:34px;border:1px dashed var(--von);border-radius:13px;color:var(--hal)}
+.csat{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.csat a{display:flex;gap:12px;align-items:center;background:var(--fel);border:1px solid var(--von);border-radius:12px;overflow:hidden}.csat a:hover{border-color:var(--ki)}.csat .kep{width:74px;height:74px;flex:none}.csat span:last-child{padding-right:10px;overflow-wrap:anywhere;font-weight:600}.csat small{display:block;font-weight:400;color:var(--hal)}
+.naplo{background:var(--fel);border:1px solid var(--von);border-radius:13px;padding:18px 20px;margin-top:14px}.naplo ul{margin:10px 0 0;padding-left:18px}.naplo li{margin:5px 0;overflow-wrap:anywhere}.naplo li a:hover{color:var(--ki)}
+.lapok{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.pn{display:flex;justify-content:space-between;gap:12px;margin-top:36px;border-top:1px solid var(--von);padding-top:18px}.pn .gomb{max-width:48%}.pn a:last-child{text-align:right;margin-left:auto}
+/* mobil: a JS teszi rá az m osztályt */
+.m #app{display:block}.m body{padding-top:0}.m #app{max-width:var(--mw,100%);margin:auto}.m #menu{position:fixed;z-index:20;left:var(--ml,0);width:290px;max-width:86%;visibility:hidden;transform:translateX(-30px);opacity:0;transition:.16s}.m.nyit #menu{visibility:visible;transform:none;opacity:1;box-shadow:0 0 0 200vmax #0009}
+.m #ham{display:block}.m main{padding:14px 14px 34px}.m h1{font-size:27px}.m .sav input{flex:1 1 100%;order:5}.m .sav .gomb{flex:1}
+.m .kartya{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.m .kartya .kep{height:250px}.m .kartya .video .kep{height:auto;aspect-ratio:16/9}.m .v .t{padding:11px}.m .kartya .short .le{font-size:12.5px}
+.m .fal{grid-template-columns:repeat(2,minmax(0,1fr))}.m .fal .video .kep{height:auto;aspect-ratio:16/9}
+.m .lista .kep{width:112px}.m .lista .t{display:flex}.m .lista .lat{align-self:flex-start}
+.m .hos{grid-template-columns:minmax(0,1fr)}.m .hos .kep{min-height:0;height:300px}.m .hos .video .kep,.m .hos.video .kep{height:auto;aspect-ratio:16/9}.m .hos .t{padding:18px}.m .hos .cim{font-size:22px}
+.m .csemp{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.m .csemp a{height:130px}.m .csat{grid-template-columns:minmax(0,1fr)}.m .szur select,.m .szur>.gomb{flex:1 1 45%}.m .szur .cs{flex:1 1 100%}.m .cs .gomb{flex:1}
+</style></head><body>
+<div id="app"><nav id="menu" aria-label="Főmenü"></nav><main><div class="sav">
+<button class="gomb" id="ham">☰ Menü</button><input id="ker" type="search" placeholder="Keresés a videók között" aria-label="Keresés a videók között">
+<button class="gomb" id="mob" aria-pressed="false">Mobilnézet</button><button class="gomb" id="tema">Világos</button></div><div id="lap"></div></main></div>
+<noscript>Az oldalhoz JavaScript kell.</noscript>
+<script>
+const D=/*ADAT*/null,V=D.videok,$=s=>document.querySelector(s),R=document.documentElement;
+const T=Object.fromEntries(D.temak.map(t=>[t.id,t])),HO='jan. febr. márc. ápr. máj. jún. júl. aug. szept. okt. nov. dec.'.split(' ');
+const mem={};const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('fvl-'+k))??mem[k]??d}catch(e){return mem[k]??d}},set=(k,v)=>{mem[k]=v;try{localStorage.setItem('fvl-'+k,JSON.stringify(v))}catch(e){}};
+const E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let latott=new Set(get('latott',[])),nezet=get('nezet','kartya'),rend='uj',csak=false,oldal=1,nyitva=null;
+const uj=new Set(D.valtozasok[0].uj),url=v=>v.tipus=='short'?'https://www.youtube.com/shorts/'+v.id:'https://www.youtube.com/watch?v='+v.id;
+const hossz=s=>!s?'':(s>=3600?Math.floor(s/3600)+':'+String(Math.floor(s%3600/60)).padStart(2,'0'):Math.floor(s/60))+':'+String(s%60).padStart(2,'0');
+const ma=()=>{const d=new Date();return[d.getFullYear(),d.getMonth()+1,d.getDate()]};
+function nap(s){const[y,h,n]=s.slice(0,10).split('-').map(Number),m=ma(),k=Math.round((new Date(...[m[0],m[1]-1,m[2]])-new Date(y,h-1,n))/864e5);const a=(y!=m[0]?y+'. ':'')+HO[h-1]+' '+n+'.';return k==0?'ma, '+a:k==1?'tegnap, '+a:a}
+const mikor=s=>nap(s)+' '+s.slice(11).replace(/^0/,'');
+const KEP=v=>(v.tipus=='short'?['oar2','maxresdefault','hqdefault']:['maxresdefault','hqdefault']).map(n=>'https://i.ytimg.com/vi/'+v.id+'/'+n+'.jpg');
+window.kepHiba=i=>{const l=i.dataset.k.split(' ');const n=l.shift();if(n){i.dataset.k=l.join(' ');i.src=n}else i.style.visibility='hidden'};window.kepOk=i=>{if(i.naturalWidth<=120)kepHiba(i)};
+const img=(v,c='',alt='')=>{const[k,...r]=KEP(v);return`<img class="${c}" loading="lazy" src="${k}" data-k="${r.join(' ')}" alt="${E(alt)}" onload="kepOk(this)" onerror="kepHiba(this)">`};
+const kep=v=>`<a class="kep" href="${url(v)}" target="_blank" rel="noopener" aria-label="Megnyitás a YouTube-on: ${E(v.cim)}">${v.tipus=='video'?img(v,'hat'):''}${img(v)}<u></u>${uj.has(v.id)&&D.valtozasok.length>1?'<b>Új</b>':''}${v.mp?`<i>${hossz(v.mp)}</i>`:''}</a>`;
+const lat=v=>`<button class="lat" data-l="${v.id}" aria-pressed="${latott.has(v.id)}">${latott.has(v.id)?'✓ Megnéztem':'Megnéztem?'}</button>`;
+const reszlet=v=>`<a class="tm" style="--c:${T[v.tema].szin}" href="#/tema/${v.tema}">${E(T[v.tema].nev)}</a><a class="cim" href="${url(v)}" target="_blank" rel="noopener">${E(v.cim)}</a><div class="le">${E(v.leiras)}</div><div class="me"><strong>Beraktad: ${mikor(v.kuldve)}</strong><br>${v.csatorna?`<a href="#/csatorna/${encodeURIComponent(v.csatorna)}">${E(v.csatorna)}</a>`:''}${v.feltoltve?` · feltöltve ${v.feltoltve.replace(/-/g,'. ')}.`:''}</div>`;
+const kartya=v=>`<article class="v ${v.tipus} ${latott.has(v.id)?'kesz':''}">${kep(v)}<div class="t">${reszlet(v)}${lat(v)}</div></article>`;
+const racs=l=>`<div class="${nezet}">${l.map(kartya).join('')}</div>`;
+const H=[['1p','1 percig',v=>v.mp&&v.mp<=60],['3p','1–3 perc',v=>v.mp>60&&v.mp<=180],['20p','3–20 perc',v=>v.mp>180&&v.mp<=1200],['hosszu','20 perc fölött',v=>v.mp>1200]];
+const MENU=[['','Kezdőlap'],['osszes','Minden videó',()=>V.length],['ai','Csak AI',()=>V.filter(v=>T[v.tema].ai).length],
+['g-tema','Témák',null,D.temak.map(t=>['tema/'+t.id,t.ikon+' '+t.nev,()=>V.filter(v=>v.tema==t.id).length])],
+['g-hossz','Mennyi időd van?',null,H.map(h=>['hossz/'+h[0],h[1],()=>V.filter(h[2]).length])],
+['ido','Mikor raktad be?'],['csatornak','Csatornák'],['megneztem','Megnéztem',()=>V.filter(v=>latott.has(v.id)).length],['valtozas','Mi változott?']];
+const LAPOS=MENU.flatMap(m=>m[3]?m[3]:[m]);const ut=()=>{try{return decodeURIComponent(location.hash.replace(/^#\/?/,''))}catch(e){return''}};
+function menu(){const u=ut(),ag=MENU.find(m=>m[3]&&m[3].some(g=>g[0]==u)),ny=nyitva===null?ag&&ag[0]:nyitva;
+$('#menu').innerHTML=`<a class="logo" href="#/"><svg viewBox="0 0 140 128" aria-hidden="true"><g transform="translate(21 0) skewX(-10)" fill="none" stroke-width="13"><path d="M22 116V54A42 42 0 0 1 64 12H92" stroke="var(--jel)"/><path d="M46 116V72A22 22 0 0 1 68 50H84" stroke="#50ADC9"/></g><circle cx="126.9" cy="12" r="7" fill="#F2A230"/></svg>FECO<br>VIDEÓLISTA</a>`+MENU.map(m=>m[3]?`<button class="mp ${ag==m?'ut':''}" data-g="${m[0]}" aria-expanded="${ny==m[0]}"><span>${m[1]}</span><span class="db">${ny==m[0]?'▾':m[3].length+' ▸'}</span></button>`+(ny==m[0]?m[3].map(g=>pont(g,u,'gy')).join(''):''):pont(m,u,'')).join('')+`<div class="also"><button class="gomb fo" id="vel">Mit nézzek most?</button><span>Frissítve: ${mikor(D.frissitve)}<br>Minden reggel frissül.</span></div>`;
+const a=$('.mp.akt');a&&a.scrollIntoView({block:'nearest'})}
+const pont=(m,u,c)=>`<a class="mp ${c} ${m[0]==u?'akt':''}" ${m[0]==u?'aria-current="page"':''} href="#/${m[0]}"><span>${m[1]}</span>${m[2]?`<span class="db">${m[2]()}</span>`:''}</a>`;
+const fej=(c,a,sz)=>`<div class="morzsa"><a href="#/">Kezdőlap</a>${sz?' › '+sz:''} › ${E(c)}</div><h1>${E(c)}</h1><p class="al">${a}</p>`;
+const SZUR=()=>`<div class="szur"><div class="cs" role="group" aria-label="Nézet">${[['kartya','Kártyák'],['lista','Lista'],['fal','Képfal']].map(n=>`<button class="gomb" data-n="${n[0]}" aria-pressed="${nezet==n[0]}">${n[1]}</button>`).join('')}</div><select id="rend" aria-label="Sorrend">${[['uj','Legutóbb berakott elöl'],['regi','Legrégebben berakott elöl'],['rovid','Legrövidebb elöl'],['hosszu','Leghosszabb elöl']].map(r=>`<option value="${r[0]}" ${rend==r[0]?'selected':''}>${r[1]}</option>`).join('')}</select><button class="gomb" id="csak" aria-pressed="${csak}">Csak amit még nem láttam</button></div>`;
+function lista(l,szurheto=true){if(szurheto&&csak)l=l.filter(v=>!latott.has(v.id));l=[...l].sort({uj:(a,b)=>b.kuldve.localeCompare(a.kuldve),regi:(a,b)=>a.kuldve.localeCompare(b.kuldve),rovid:(a,b)=>(a.mp||1e9)-(b.mp||1e9),hosszu:(a,b)=>b.mp-a.mp}[rend]);
+const n=12,p=Math.max(1,Math.ceil(l.length/n));oldal=Math.min(oldal,p);return SZUR()+(l.length?racs(l.slice((oldal-1)*n,oldal*n)):'<div class="ures">Itt most nincs videó.</div>')+(p>1?`<div class="lapok">${Array.from({length:p},(_,i)=>`<button class="gomb" data-p="${i+1}" aria-pressed="${oldal==i+1}">${i+1}. oldal</button>`).join('')}</div>`:'')}
+const napok=l=>{const m={};l.forEach(v=>(m[v.kuldve.slice(0,10)]??=[]).push(v));return m};
+function kezdo(){const h=V[0];return`<h1>Mit nézzek meg?</h1><p class="al">${V.length} videó, ebből ${V.filter(v=>!latott.has(v.id)).length} még megnézésre vár.</p>
+<section class="hos ${h.tipus}">${kep(h)}<div class="t"><span class="me"><strong>Legutóbb ezt raktad be</strong></span>${reszlet(h)}<div class="go"><a class="gomb fo" href="${url(h)}" target="_blank" rel="noopener">Megnézem a YouTube-on</a>${lat(h)}</div></div></section>
+<h2>Témák</h2><div class="csemp">${D.temak.map(t=>{const l=V.filter(v=>v.tema==t.id);return l.length?`<a style="--c:${t.szin}" href="#/tema/${t.id}"><span class="kep">${img(l[0])}</span><span>${t.ikon} ${E(t.nev)}<small>${l.length} videó</small></span></a>`:''}).join('')}</div>
+<h2>Frissen berakva</h2><div class="kartya">${V.slice(1,6).map(kartya).join('')}</div>`}
+function rajz(){const u=ut(),q=$('#ker').value.trim().toLowerCase(),[a,...bb]=u.split('/'),b=bb.join('/');let h;
+if(q){const n=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const l=V.filter(v=>n([v.cim,v.leiras,v.csatorna,T[v.tema].nev].join(' ')).includes(n(q)));h=fej('Keresés',`${l.length} találat erre: „${E(q)}”`)+lista(l)}
+else if(a=='osszes')h=fej('Minden videó',V.length+' videó a listán.')+lista(V);
+else if(a=='ai'){const l=V.filter(v=>T[v.tema].ai);h=fej('Csak AI',l.length+' videó az AI-témákból.')+lista(l)}
+else if(a=='tema'&&T[b]){const l=V.filter(v=>v.tema==b);h=fej(T[b].nev,l.length+' videó ebben a témában.','Témák')+lista(l)}
+else if(a=='hossz'&&H.some(x=>x[0]==b)){const x=H.find(x=>x[0]==b),l=V.filter(x[2]);h=fej(x[1],l.length+' videó fér bele.','Mennyi időd van?')+lista(l)}
+else if(a=='csatorna'){const l=V.filter(v=>v.csatorna==b);h=fej(b,l.length+' videó ettől a csatornától.','<a href="#/csatornak">Csatornák</a>')+lista(l)}
+else if(a=='megneztem')h=fej('Megnéztem','A jelöléseket ez a böngésző jegyzi meg, másik eszközön nem látszanak.')+(csak=false,lista(V.filter(v=>latott.has(v.id))));
+else if(a=='ido'){const m=Object.entries(napok(V)),n=3,p=Math.ceil(m.length/n);oldal=Math.min(oldal,p);h=fej('Mikor raktad be?','Napok szerint, a legfrissebb elöl.')+m.slice((oldal-1)*n,oldal*n).map(([d,l])=>`<div class="nap">${nap(d)} · ${l.length} videó</div><div class="lista">${l.map(kartya).join('')}</div>`).join('')+(p>1?`<div class="lapok">${Array.from({length:p},(_,i)=>`<button class="gomb" data-p="${i+1}" aria-pressed="${oldal==i+1}">${i+1}. oldal</button>`).join('')}</div>`:'')}
+else if(a=='csatornak'){const m={};V.forEach(v=>v.csatorna&&(m[v.csatorna]??=[]).push(v));const l=Object.entries(m).sort((x,y)=>y[1].length-x[1].length||x[0].localeCompare(y[0],'hu'));h=fej('Csatornák',l.length+' csatornától van videó a listán.')+`<div class="csat" style="margin-top:18px">${l.map(([c,x])=>`<a href="#/csatorna/${encodeURIComponent(c)}"><span class="kep">${img(x[0])}</span><span>${E(c)}<small>${x.length} videó</small></span></a>`).join('')}</div>`}
+else if(a=='valtozas')h=fej('Mi változott?','A legutóbbi frissítések, a legfrissebb elöl.')+D.valtozasok.slice(0,10).map(c=>`<div class="naplo"><strong>${mikor(c.ido)}</strong><div>${E(c.szoveg)}</div>${c.uj.length?`<ul>${c.uj.map(i=>V.find(v=>v.id==i)).filter(Boolean).map(v=>`<li><a href="${url(v)}" target="_blank" rel="noopener">${E(v.cim)}</a></li>`).join('')}</ul>`:''}</div>`).join('');
+else h=kezdo();
+const i=LAPOS.findIndex(m=>m[0]==u);if(!q&&i>=0){const e=LAPOS[i-1],k=LAPOS[i+1];h+=`<div class="pn">${e?`<a class="gomb" href="#/${e[0]}">‹ ${e[1]}</a>`:''}${k?`<a class="gomb" href="#/${k[0]}">${k[1]} ›</a>`:''}</div>`}
+$('#lap').innerHTML=h;menu()}
+function meret(){const k=get('mobil',false),m=k||innerWidth<860;R.classList.toggle('m',m);const kell=k&&innerWidth>430;R.style.setProperty('--mw',kell?'412px':'100%');R.style.setProperty('--ml',kell?(R.clientWidth-412)/2+'px':'0px');$('#mob').setAttribute('aria-pressed',k)}
+function szin(){const t=get('szin','sotet');R.dataset.t=t;$('#tema').textContent=t=='sotet'?'Világos':'Sötét'}
+addEventListener('hashchange',()=>{oldal=1;nyitva=null;$('#ker').value='';R.classList.remove('nyit');rajz();scrollTo(0,0)});addEventListener('resize',meret);
+$('#ker').addEventListener('input',()=>{oldal=1;rajz()});
+document.addEventListener('change',e=>{if(e.target.id=='rend'){rend=e.target.value;oldal=1;rajz()}});
+document.addEventListener('keydown',e=>{if(e.key=='Escape')R.classList.remove('nyit')});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b){if(R.classList.contains('nyit')&&!e.target.closest('#menu')){e.preventDefault();R.classList.remove('nyit')}return}const d=b.dataset;
+if(b.id=='ham')R.classList.add('nyit');else if(b.id=='mob'){set('mobil',!get('mobil',false));meret()}else if(b.id=='tema'){set('szin',get('szin','sotet')=='sotet'?'vilagos':'sotet');szin()}
+else if(b.id=='csak'){csak=!csak;oldal=1;rajz()}else if(d.n){nezet=d.n;set('nezet',nezet);rajz()}else if(d.p){oldal=+d.p;rajz();scrollTo(0,0)}
+else if(d.l){latott.has(d.l)?latott.delete(d.l):latott.add(d.l);set('latott',[...latott]);rajz()}
+else if(d.g){const m=MENU.find(m=>m[0]==d.g),ny=b.getAttribute('aria-expanded')=='true';if(ny){nyitva='';menu()}else if(R.classList.contains('m')){nyitva=d.g;menu()}else location.hash='#/'+m[3][0][0]}
+else if(b.id=='vel'){const l=V.filter(v=>!latott.has(v.id)),v=(l.length?l:V)[Math.floor(Math.random()*(l.length||V.length))];window.open(url(v),'_blank','noopener')}});
+meret();szin();rajz();
+</script></body></html>

@@ -20,3 +20,5 @@ Megnézendő YouTube-videók listája: https://fecoaiall.github.io/feco-videolis
 3. `python3 forras/epit.py`, majd commit és push a main ágra.
 
 Az oldal nyilvános: e-mail-cím, levélszöveg vagy más személyes adat nem kerülhet a tárhelyre.
+
+Feco kérései: a videó mindig a YouTube-on nyíljon meg (ne beágyazva), mert ott a saját Premium-előfizetésével nézi. Minden videónál legyen ott a link és a „Link másolása” gomb.

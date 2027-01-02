@@ -52,6 +52,15 @@
  ],
  "valtozasok": [
   {
+   "ido": "2027-01-02 06:33",
+   "uj": [
+    "ksvPTUJY3ho",
+    "yde5ziU76oI",
+    "ZjDCvtVyZCU"
+   ],
+   "szoveg": "Három új videó került fel; a hosszuk és a csatornájuk még hiányzik, a következő frissítés pótolja."
+  },
+  {
    "ido": "2026-12-31 09:29",
    "uj": [],
    "szoveg": "Minden videónál ott a link, és a „Link másolása” gombbal egy kattintással kimásolható."
@@ -86,6 +95,42 @@
   }
  ],
  "videok": [
+  {
+   "id": "ksvPTUJY3ho",
+   "tipus": "video",
+   "tema": "ai-media",
+   "kuldve": "2027-01-01 18:49",
+   "mp": 0,
+   "feltoltve": "",
+   "csatorna": "",
+   "cim": "Forget Claude. DeepSeek Can NOW Recreate ANY Viral Short (100% FREE)",
+   "leiras": "A cím szerint a DeepSeekkel ingyen újraalkothatók a népszerű rövid videók.",
+   "hianyos": true
+  },
+  {
+   "id": "yde5ziU76oI",
+   "tipus": "video",
+   "tema": "technika",
+   "kuldve": "2027-01-01 18:48",
+   "mp": 0,
+   "feltoltve": "",
+   "csatorna": "",
+   "cim": "This Tiny ESP32-S3 Board Can See, Hear and Feel | Proton AI Core Vision+",
+   "leiras": "A Proton AI Core Vision+ nevű, ESP32-S3-alapú apró panelről szól, amely a cím szerint lát, hall és érzékel.",
+   "hianyos": true
+  },
+  {
+   "id": "ZjDCvtVyZCU",
+   "tipus": "video",
+   "tema": "claude",
+   "kuldve": "2027-01-01 18:47",
+   "mp": 0,
+   "feltoltve": "",
+   "csatorna": "",
+   "cim": "Claude Opus 5.6 Is Getting Scary Good at Engineering",
+   "leiras": "A cím szerint a Claude Opus 5.6 már ijesztően jó a mérnöki feladatokban.",
+   "hianyos": true
+  },
   {
    "id": "lLGg7tiZ6dY",
    "tipus": "short",
